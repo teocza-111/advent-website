@@ -20,9 +20,9 @@ document.onkeydown = function (event) {
 
     // c. limit: don't let them leave the desk
     if (x < 0) x = 0;
-    if (x > 600) x = 600;
+    if (x > 800) x = 800;
     if (y < 0) y = 0;
-    if (y > 300) y = 300;
+    if (y > 500) y = 500;
 
     // d. move: put the glass at the new position
     glass.style.left = x - 10 + "px";
